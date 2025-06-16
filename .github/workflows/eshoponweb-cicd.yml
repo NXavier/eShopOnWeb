@@ -8,7 +8,7 @@ env:
   RESOURCE-GROUP: rg-eshoponweb-NAME
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
-  SUBSCRIPTION-ID: SUBSCRIPTION-ID
+  SUBSCRIPTION-ID: 0684987f-b003-42b3-bdd7-17990ec54fa8
   WEBAPP-NAME: eshoponweb-webapp-testNX
 
 jobs:
